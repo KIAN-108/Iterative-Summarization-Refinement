@@ -185,9 +185,9 @@ python src/refinement_loop.py \
 
 ## 📬 Contact
 
-**Prince Agarwal**
+**Deepak Kumar**
 B.Tech, IIT Kanpur
-📧 kprince24@iitk.ac.in
+📧 deepakk24@iitk.ac.in
 
 ---
 
